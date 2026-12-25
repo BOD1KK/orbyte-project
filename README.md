@@ -44,7 +44,7 @@ The project is split into independent repositories by area of responsibility. Th
 | **Orbyte System** *(current)* | — | Umbrella repository and high-level documentation | [`orbyte-system`](https://github.com/BOD1KK/orbyte-server-app) |
 | **Orbyte Server** | Python, FastAPI, Flask, Socket.IO, SQLite, ONNX, OpenCV | Central server, CV service, API, web portal, analytics, and device orchestration | [`orbyte-server`](https://github.com/BOD1KK/orbyte-server) |
 | **Orbyte Gateway** | Bare-metal STM32, C, UDP/IP, RS-485 | Protocol-aware `Binary UDP/IP ↔ Binary RS-485` gateway with telemetry | [`orbyte-gateway`](https://github.com/BOD1KK/AcuLiteV1_firmware) |
-| **Orbyte Turnstile** | RTOS ESP32-C6, C/C++, RS-485 | Turnstile demo stand firmware (with built-in RFID reader) | [`orbyte-turnstile`](https://github.com/BOD1KK/pacs_orbyte_turnslite_firmware) |
+| **Orbyte Turnstile** | RTOS ESP32-C6, C/C++, RS-485 | Turnstile demo stand firmware (with built-in RFID reader) | [`orbyte-turnstile`](https://github.com/BOD1KK/orbyte-turnslite) |
 | **Orbyte Client** | Python, PyQt6, REST, WebSocket (Socket.IO) | Cross-platform desktop workstation for security posts | [`orbyte-client`](https://github.com/BOD1KK/orbyte-client) |
 
 ---
