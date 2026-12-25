@@ -44,7 +44,7 @@
 | **Orbyte System** *(текущий)* | — | Главный обзорный репозиторий и общая документация | [`orbyte-system`](https://github.com/BOD1KK/orbyte-server-app) |
 | **Orbyte Server** | Python, FastAPI, Flask, Socket.IO, SQLite, ONNX, OpenCV | Центральный сервер, CV-сервис, API, веб-портал, аналитика и оркестрация устройств | [`orbyte-server`](https://github.com/BOD1KK/orbyte-server) |
 | **Orbyte Gateway** | Bare-metal STM32, C, UDP/IP, RS-485 | Протокольный шлюз связи `Binary UDP/IP ↔ Binary RS-485` с телеметрией | [`orbyte-gateway`](https://github.com/BOD1KK/AcuLiteV1_firmware) |
-| **Orbyte Turnstile** | RTOS ESP32-C6, C/C++, RS-485 | Прошивка демо-стенда турникета (со встроенным RFID-считывателем) | [`orbyte-turnstile`](https://github.com/BOD1KK/pacs_orbyte_turnslite_firmware) |
+| **Orbyte Turnstile** | RTOS ESP32-C6, C/C++, RS-485 | Прошивка демо-стенда турникета (со встроенным RFID-считывателем) | [`orbyte-turnstile`](https://github.com/BOD1KK/orbyte-turnslite) |
 | **Orbyte Client** | Python, PyQt6, REST, WebSocket (Socket.IO) | Кроссплатформенное АРМ* поста охраны | [`orbyte-client`](https://github.com/BOD1KK/orbyte-client) |
 
 *\* АРМ — автоматизированное рабочее место.*
